@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom components */
+.field-error { color: #b91c1c; font-size: 0.9rem; margin-top: 0.25rem; }
+
+@layer components {
+  /* Use plain CSS for spinner to avoid @apply issues */
+  .spinner-base {
+    display: inline-block;
+    border-radius: 9999px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgba(255,255,255,0.3);
+    border-top-color: white;
+    animation: spin 1s linear infinite;
+    vertical-align: middle;
+  }
+  .spinner-sm { width: 1rem; height: 1rem; border-width: 2px; }
+  .spinner-md { width: 1.25rem; height: 1.25rem; border-width: 2px; }
+  .spinner-lg { width: 1.5rem; height: 1.5rem; border-width: 2px; }
+
+  /* keep dark-mode color rule */
+  .dark .spinner-base { border-color: rgba(255,255,255,0.3); }
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }

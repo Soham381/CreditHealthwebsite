@@ -1,0 +1,17 @@
+{
+  "name": "credithealth",
+  "version": "1.0.0",
+  "description": "AI-powered Credit Score Tracker & Financial Health Assistant",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start-backend": "node backend/src/index.js",
+    "dev-backend": "cd backend && nodemon src/index.js",
+    "dev": "npm --prefix frontend run dev",
+    "dev:all": "concurrently \"npm run dev-backend\" \"npm --prefix frontend run dev\"",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:frontend": "npm --prefix frontend run test -- --run",
+    "test:frontend:watch": "npm --prefix frontend run test --"
+  },
+  "private": true
+}
